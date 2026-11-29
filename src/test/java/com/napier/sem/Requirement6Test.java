@@ -65,7 +65,7 @@ public class Requirement6Test {
             System.setOut(new PrintStream(output));
             req6.printReport(countries, "Caribbean", 1);
             String printed = output.toString();
-            assertTrue(printed.contains("Top 1 Populated Countries in Region: Caribbean"));
+            assertTrue(printed.contains("REPORT: REQ-06 - Top 1 Populated Countries in Region: Caribbean"));
             assertTrue(printed.contains("Cuba"));
             assertTrue(printed.contains("La Habana"));
         } finally {
