@@ -275,7 +275,13 @@ public class App {
         Requirement17 req17 = new Requirement17(app.getConnection());
         ArrayList<City> worldCapitalCities = req17.getAllCapitalCitiesWorld();
         req17.printCapitalCities(worldCapitalCities);
-
+        // ==========================================
+        // REQ-18: Top N Populated Capital Cities in the World
+        // ==========================================
+        System.out.println("\n--- Testing Requirement 18 ---");
+        Requirement18 req18 = new Requirement18(app.getConnection());
+        ArrayList<City> topWorldCapitals = req18.getTopCapitalCitiesInWorld(10);
+        req18.printReport(topWorldCapitals, 10);
         // ==========================================
         // REQ-19: All Capital Cities in a Region
         // ==========================================
@@ -367,7 +373,12 @@ public class App {
         Requirement32 req32 = new Requirement32(app.getConnection());
         ArrayList<String> languagePopulationReport = req32.getLanguagePopulationReport();
         req32.printReport(languagePopulationReport);
-
+        // ==========================================
+        // REQ-28: Total Population of a Region
+        // ==========================================
+        System.out.println("\n--- Testing Requirement 28 ---");
+        Requirement28 req28 = new Requirement28(app.getConnection());
+        req28.printRegionPopulation("Caribbean");
         // Disconnect cleanly from database
         app.disconnect();
     }

@@ -274,6 +274,7 @@ public class Requirement6Test {
 
             assertTrue(printed.contains(
                     "Top 1 Populated Countries in Region: Caribbean"));
+            assertTrue(printed.contains("REPORT: REQ-06 - Top 1 Populated Countries in Region: Caribbean"));
             assertTrue(printed.contains("Cuba"));
             assertTrue(printed.contains("La Habana"));
             assertTrue(printed.contains("Population"));
